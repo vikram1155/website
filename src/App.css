@@ -822,9 +822,9 @@ textarea {
   }
 }
 .closing-section-content {
-  display: flex;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   align-items: center;
-  justify-content: space-between;
   gap: 2rem;
 }
 .closing-copy {
@@ -837,6 +837,9 @@ textarea {
 }
 .closing-copy p {
   margin: 0;
+}
+.closing-image {
+  width: 100%;
 }
 .work-section {
   padding-block: var(--section-space);
@@ -1086,11 +1089,8 @@ textarea {
 }
 @media (max-width: 699px) {
   .closing-section-content {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-  .closing-section-content > div:last-child {
-    max-width: 400px;
+    grid-template-columns: 1fr;
+    align-items: start;
   }
   .header-nav {
     position: absolute;

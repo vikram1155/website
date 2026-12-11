@@ -50,7 +50,7 @@ export default function ClosingSection({
           </p>
           <p>See you there 🙌</p>
         </div>
-        <div style={{ width: "100%", maxWidth: "400px" }}>
+        <div className="closing-image">
           <PlaceholderImage
             src={closingBackground}
             alt="Closing placeholder"
