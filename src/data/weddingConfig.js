@@ -46,7 +46,7 @@ export const weddingConfig = {
     ],
     placeholderName: "Your name",
     placeholderNote: "Optional note",
-    telegramLink: "https://t.me/yourgroup",
+    telegramLink: "https://t.me/+ByFHLw8W5rQwM2U1",
   },
   guide: [
     {
