@@ -113,7 +113,7 @@ export const wedding = {
     "Is Monica fragile? Yes. A flower? Definetely not! More like a.. bomb. An always ticking Time bomb 💥",
     "Vikram found his Betal! Every week brings a live episode: Monica firing impossible questions, Vikram just trying to survive. Never giving up, never winning either. 😅",
   ],
-  photoSharing: { telegramUrl: "https://t.me/+ByFHLw8W5rQwM2U1" },
+  photoSharing: { telegramUrl: "https://telegram.me/+ByFHLw8W5rQwM2U1" },
   moi: {
     qrValue: "UPI_QR_VALUE_HERE",
     amounts: ["₹200", "₹500", "₹1,000", "₹2,000"],
