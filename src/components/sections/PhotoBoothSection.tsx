@@ -2,58 +2,68 @@ import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Camera, ChevronLeft, ChevronRight } from "lucide-react";
 import Section from "../Section";
+import image2018 from "../../assets/2018.jpg";
+import image2019A from "../../assets/2019-1.jpg";
+import image2019 from "../../assets/2019.jpg";
+import image2020 from "../../assets/2020.jpg";
+import image2021 from "../../assets/2021.JPG";
+import image2022 from "../../assets/2022.jpg";
+import image2023 from "../../assets/2023.jpg";
+import image2024 from "../../assets/2024.jpg";
+import image2025 from "../../assets/2025.jpg";
+import image2026 from "../../assets/2026.png";
 
 const photoMoments = [
   {
     period: "2018 · SSN did what it does best",
     note: "Seedling. The March Past both of us never wanted to attend.",
-    image:
-      "https://camo.githubusercontent.com/5e45bc648dba68520ce949a53690af6bcef2880f84a1d46cbb1636649afd6d84/68747470733a2f2f796176757a63656c696b65722e6769746875622e696f2f73616d706c652d696d616765732f696d6167652d313032312e6a7067",
+    image: image2018,
   },
-  {
-    period: "2018 · Clock tower",
-    note: "Two hours that were supposed to be a quick hello.",
-    image: null,
-  },
+  // {
+  //   period: "2018 · Clock tower",
+  //   note: "Two hours that were supposed to be a quick hello.",
+  //   image: image2019A,
+  // },
   {
     period: "2019 · Fraaands",
     note: "Roamed the campus, clocked 10k for no reason",
-    image: null,
+    image: image2019,
   },
   {
     period: "2020 · Covid, and wierd distance",
     note: "Secret calls made the distance feel smaller.",
-    image: null,
+    image: image2020,
   },
   {
     period: "2021 · Farewell, but temporary",
-    note: "Last day pierced hard, realisations wasn't fun.",
-    image: null,
+    note: "Last day hit hard, realisations wasn't fun.",
+    image: image2021,
   },
   {
     period: "2022 · Career, even more distance",
     note: "Boring days ending with an hourly chat",
-    image: null,
+    image: image2022,
   },
   {
     period: "2023 · Surprises, call and nothing else",
     note: "Secret half day dates, and a lot of KFC.",
-    image: null,
+    image: image2023,
   },
   {
     period: "2024 · Trolls, fights, and more fights",
     note: "Chennai to Bangalore to Chennai to Bangalore to Chennai to Bangalore ",
-    image: null,
+    image: image2024,
   },
   {
     period: "2025 · Long awaited family chapters",
     note: "'Family' things going as per plan, yet not as per plan.",
-    image: null,
+    image: image2025,
   },
   {
-    period: "2026 · Us, here",
-    note: "All those years, leading to this weekend.",
-    image: null,
+    period: "2026 · Nerla vanthu parunga guys 😅",
+    note: "Kadhal, Kalyanam and Matrum pala!!",
+    image: image2026,
+    blur: true,
   },
 ];
 
@@ -138,7 +148,7 @@ export default function PhotoBoothSection({
             >
               {activeMoment.image ? (
                 <img
-                  className="photobooth-image"
+                  className={`photobooth-image${activeMoment.blur ? " photobooth-image--blurred" : ""}`}
                   src={activeMoment.image}
                   alt={activeMoment.note}
                 />

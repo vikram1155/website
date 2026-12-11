@@ -14,7 +14,7 @@ export default function Header() {
   const links = [
     ["#events", "Details"],
     ["#story", "Story"],
-    ["#messages", "Messages"],
+    // ["#messages", "Messages"],
     ["#missions", "Missions"],
     ["#write-to-us", "Write To Us"],
     ["#gift-us", "Gift Us"],

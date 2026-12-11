@@ -1,5 +1,7 @@
 import PlaceholderImage from "../PlaceholderImage";
 import Section from "../Section";
+import closingBackground from "../../assets/closing-bg.png";
+
 export default function ClosingSection({
   background,
 }: {
@@ -50,7 +52,7 @@ export default function ClosingSection({
         </div>
         <div style={{ maxWidth: "400px", width: "100%" }}>
           <PlaceholderImage
-            src={"/images/closing.jpg"}
+            src={closingBackground}
             alt="Closing placeholder"
             label="Closing"
           />

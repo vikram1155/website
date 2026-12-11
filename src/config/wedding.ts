@@ -14,7 +14,7 @@ export const wedding = {
   hero: {
     image: "/images/hero.jpg",
     fallback: "A very important photo is loading here later.",
-    note: "A suspicious amount of planning to make it extra official!",
+    note: "Too much planning just to ensure nothing goes as planned. Well, also, we’re making it extra official!",
   },
   venue: {
     name: "Samyughtha Mahal, Madurai",
@@ -25,7 +25,7 @@ export const wedding = {
     {
       date: "12 December",
       label: "Engagement 💍",
-      time: "4:45 PM onwards",
+      time: "4:45 PM to 5.45 PM",
     },
     {
       date: "12 December",
@@ -98,10 +98,10 @@ export const wedding = {
     "Catch Vikram having a mini existential crisis in the middle of the ceremony",
     "Capture Monica bursting into laughter at one of Vikram’s jokes (mostly she might be annoyed)",
     "A photo of us looking at each other like, 'Wait, did we really pull this off?'",
-    "Someone enjoying 4 scoops of ice cream and reaching for the 5th (Vikram, is that you?)",
+    "Someone enjoying 4 scoops of ice cream and reaching for the 5th (Vikram for sure tho!)",
     "Capture a wholesome moment between the couple and their parents",
     "Get a candid shot of the couple laughing together when they think nobody’s watching",
-    "Finally, a cute picture of us in our wedding outfits 😊",
+    "Finally, a good picture of us in our wedding outfits 😊",
   ],
   randomFacts: [
     "Classic Vikram: no popcorn for Monica, buying the cheapest 60-rupee tickets, and upgrading themselves to the 200-rupee seats 😈",
@@ -111,6 +111,7 @@ export const wedding = {
     "We tried the FLAMES calculator, guess what we got for our names? 😁",
     "Monica gets angry, Vikram consoles her. Vikram gets angry, Vikram consoles her. Ava enna adikka, enna ava adikka.. perfectly balanced, as all things should be. 😎",
     "Is Monica fragile? Yes. A flower? Definetely not! More like a.. bomb. An always ticking Time bomb 💥",
+    "Vikram found his Betal! Every week brings a live episode: Monica firing impossible questions, Vikram just trying to survive. Never giving up, never winning either. 😅",
   ],
   photoSharing: { telegramUrl: "https://t.me/+ByFHLw8W5rQwM2U1" },
   moi: {
